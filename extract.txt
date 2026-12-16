@@ -1,0 +1,4 @@
+# Instructions
+1. Open the interactive chart page.
+2. Read the assignment ID and map date codes to whole-dollar integers.
+3. Save as report.json.
