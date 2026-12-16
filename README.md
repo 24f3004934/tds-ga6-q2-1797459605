@@ -1,1 +1,3 @@
-# tds-ga6-q2-1797459605
+# TDS 2026 Sep GA6 - Question 2: The chart without a CSV
+
+Extraction script and instructions for extracting exact revenue from the interactive chart.
